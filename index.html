@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Trust Network</title>
+    <meta name="description" content="An open trust network that aims to make moral good rewarded, and make moral evil not rewarded and prevented.">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        html, body {
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+        body {
+            background-color: #faf9f6;
+            color: #2a2a28;
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 20px;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+        main {
+            flex: 1;
+            display: flex;
+            padding: 6vh 24px;
+        }
+        .content {
+            width: 100%;
+            max-width: 36em;
+            margin: auto;
+        }
+        p {
+            font-size: 1em;
+            line-height: 1.5;
+            margin: 0 0 1em 0;
+        }
+        .lead {
+            font-weight: 600;
+        }
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4em 1.6em;
+            margin-top: 2.2em;
+        }
+        .links a {
+            color: #2a2a28;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 0.2em;
+        }
+        .links a:hover {
+            opacity: 0.65;
+        }
+        .copyright {
+            color: #6f6e69;
+            font-size: 0.8em;
+            margin: 1.2em 0 0 0;
+        }
+
+        /* Defined terms: bold, dotted underline, pop-up on hover, tap, or focus */
+        .term {
+            font-weight: 700;
+            text-decoration: underline dotted;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 0.2em;
+            cursor: help;
+            outline: none;
+        }
+        .term:focus-visible {
+            outline: 2px solid #2a2a28;
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+        #tip {
+            position: fixed;
+            z-index: 10;
+            left: 0;
+            top: 0;
+            width: 440px;
+            max-width: calc(100vw - 24px);
+            max-height: calc(100vh - 24px);
+            overflow-y: auto;
+            background: #ffffff;
+            color: #2a2a28;
+            border: 1px solid #e3e1db;
+            border-radius: 8px;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+            padding: 12px 14px;
+            font-size: 0.8em;
+            font-weight: 400;
+            line-height: 1.45;
+            text-align: left;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.12s ease;
+        }
+        #tip.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        #tip strong {
+            font-weight: 700;
+        }
+        #tip ul {
+            margin: 0.6em 0 0 0;
+            padding-left: 1.2em;
+        }
+        #tip li {
+            margin: 0 0 0.45em 0;
+        }
+        #tip li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Text size changes at fixed screen widths (like Surge), not fluidly */
+        @media (min-width: 600px) {
+            body { font-size: 18px; }
+            main { padding: 8vh 40px; }
+        }
+        @media (min-width: 900px) {
+            body { font-size: 17px; }
+        }
+        @media (min-width: 1200px) {
+            body { font-size: 19px; }
+        }
+        @media (min-width: 1500px) {
+            body { font-size: 21px; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="content">
+            <p class="lead">How many times have you been lied to, cheated, used, or hurt on purpose?</p>
+
+            <p>Many of us have experienced <span class="term" tabindex="0" data-term="Moral evil" data-def-id="def-moral-evil">moral evil</span>.</p>
+
+            <p>AI will likely run more and more of our systems in the coming years. If moral evil is still rewarded and not prevented then, humans using AI, and AI itself, could do it faster and at a much larger scale, and we may not be able to stop it.</p>
+
+            <p>The problem to solve is moral evil that is rewarded and not prevented: those who did it often kept their gain and were never stopped.</p>
+
+            <p>The vision is a world where everyone is kept safe, left free, treated fairly, and helped to grow, belong, and contribute. In that world, <span class="term" tabindex="0" data-term="Moral good" data-def-id="def-moral-good">moral good</span> is rewarded and is the norm, while moral evil is not rewarded and is rare.</p>
+
+            <p>The mission is to build an open trust network of humans, businesses, AIs, and robots where moral good is rewarded, and moral evil is not rewarded and is prevented.</p>
+
+            <p>Join the work, and let’s get this right.</p>
+
+            <nav class="links">
+                <a href="https://opentrustnetwork.space/Documents/Manifesto.pdf" target="_blank" rel="noopener">Manifesto</a>
+                <a href="https://opentrustnetwork.space/Documents/Proposal.pdf" target="_blank" rel="noopener">Proposal</a>
+                <a href="mailto:contact@opentrustnetwork.space">Contact</a>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Definitions: edit the text and list items here. The pop-up adds the bold "Term:" label. -->
+    <template id="def-moral-evil">
+        knowingly going against, or trying to go against, what is rightfully someone else’s, without their free and informed yes. It’s not moral evil to do only what is needed to stop evil or give needed care, if you deceive no one and cause no harm far worse than what you prevent. All five parts must be true:
+        <ul>
+            <li><strong>Witting:</strong> you know what you are doing, or you choose not to look or lie to yourself about it.</li>
+            <li><strong>Rightfully theirs:</strong> what you affect belongs to them or is owed to them, such as truth, choice, body, belongings, privacy, dignity, a fair share, or a promise.</li>
+            <li><strong>Override:</strong> they gave no free and informed yes. A yes is not free if you used their fear, need, trust, or weakness to take more than is fair.</li>
+            <li><strong>Not needed:</strong> it is not needed to stop evil or to care for someone who cannot yet say yes or no. This exception applies only if you deceive no one, use no more than needed, act against only the wrongdoer when stopping evil, and cause no harm far worse than what you prevent.</li>
+            <li><strong>Goes against it:</strong> you deceive, take, keep back, use, damage, or endanger, or you try to.</li>
+        </ul>
+    </template>
+
+    <template id="def-moral-good">
+        knowingly giving someone else the truth, a free choice, a fair deal, or real help, for their benefit, without doing moral evil to them or knowingly helping them do it. All four parts must be true:
+        <ul>
+            <li><strong>Gives:</strong> you knowingly give at least one of the four. Wishing is not giving.</li>
+            <li><strong>Intends their benefit:</strong> you do it for their good, even when it costs you. This does not require ignoring yourself, and a fair deal is fair to you too.</li>
+            <li><strong>Verifies motives:</strong> you are honest with yourself about why you do it.</li>
+            <li><strong>Excludes evil:</strong> you do no moral evil to them in doing it, and you do not knowingly help them do moral evil.</li>
+        </ul>
+    </template>
+
+    <div id="tip" role="tooltip"></div>
+
+    <script>
+        (function () {
+            var tip = document.getElementById('tip');
+            var terms = document.querySelectorAll('.term');
+            var active = null;
+
+            function place(el) {
+                var r = el.getBoundingClientRect();
+                var w = tip.offsetWidth;
+                var h = tip.offsetHeight;
+                var gap = 10;
+                var left = r.left + r.width / 2 - w / 2;
+                left = Math.max(12, Math.min(left, window.innerWidth - w - 12));
+                var top = r.top - h - gap;
+                if (top < 12) { top = r.bottom + gap; }
+                top = Math.max(12, Math.min(top, window.innerHeight - h - 12));
+                tip.style.left = left + 'px';
+                tip.style.top = top + 'px';
+            }
+
+            function show(el) {
+                active = el;
+                var tpl = document.getElementById(el.getAttribute('data-def-id'));
+                tip.innerHTML = '<strong>' + el.getAttribute('data-term') + ':</strong> ' + tpl.innerHTML;
+                tip.scrollTop = 0;
+                tip.classList.add('show');
+                place(el);
+                el.setAttribute('aria-describedby', 'tip');
+            }
+
+            function hide() {
+                if (active) { active.removeAttribute('aria-describedby'); }
+                active = null;
+                tip.classList.remove('show');
+            }
+
+            terms.forEach(function (el) {
+                el.addEventListener('mouseenter', function () { show(el); });
+                el.addEventListener('mouseleave', hide);
+                el.addEventListener('focus', function () { show(el); });
+                el.addEventListener('blur', hide);
+                el.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    if (active === el && tip.classList.contains('show') && e.detail > 0 && 'ontouchstart' in window) {
+                        hide();
+                    } else {
+                        show(el);
+                    }
+                });
+            });
+
+            document.addEventListener('click', hide);
+            window.addEventListener('scroll', function () { if (active) { place(active); } }, { passive: true });
+            window.addEventListener('resize', function () { if (active) { place(active); } });
+        })();
+    </script>
+</body>
+</html>
